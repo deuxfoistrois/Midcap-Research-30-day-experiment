@@ -1,0 +1,36 @@
+=== Current Stop Loss Status ===
+Report generated: 2026-12-12 11:20:51
+
+SNDX:
+  Current Price: $10.41
+  Entry Price: $42.50
+  Current Gain: -75.51%
+  Status: Fixed Stop Loss
+  Stop Price: $39.10
+  Trailing Activates at: 5.0% gain
+
+EPAM:
+  Current Price: $162.75
+  Entry Price: $195.00
+  Current Gain: -16.54%
+  Status: Fixed Stop Loss
+  Stop Price: $179.40
+  Trailing Activates at: 5.0% gain
+
+STRL:
+  Current Price: $300.30
+  Entry Price: $320.00
+  Current Gain: -6.16%
+  Status: Fixed Stop Loss
+  Stop Price: $294.40
+  Trailing Activates at: 5.0% gain
+
+IDCC:
+  Current Price: $260.28
+  Entry Price: $135.00
+  Current Gain: 92.80%
+  Status: TRAILING STOP ACTIVE
+  Highest Price: $427.15
+  Current Stop: $392.98
+  Activated: 2025-09-23
+
